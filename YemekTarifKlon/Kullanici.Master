@@ -1,4 +1,4 @@
-﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="YemekTarifKlon.Site1" %>
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Kullanici1.master.cs" Inherits="YemekTarifKlon.Kullanici1" %>
 
 <!DOCTYPE html>
 
